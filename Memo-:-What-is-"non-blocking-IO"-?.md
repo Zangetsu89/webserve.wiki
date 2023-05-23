@@ -1,4 +1,4 @@
-## In brief
+## Summary
 
 The data transmission is done through a connection (we can say this connection as "Input/output(IO)", and also as "socket"). 
 If one connection is blocked and the program has to wait for it, that makes a delay.
