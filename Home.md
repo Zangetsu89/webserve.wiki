@@ -4,7 +4,7 @@ Check the pages in the right-column menu.
 ***
 
 
-Here is an another list of keywords for webserve. Please add something else as you think good :)
+Here is another list of keywords for webserve. Please add something else that you think is good :)
 
 * Parallel and Concurrent processing
 * event-driven architecture
