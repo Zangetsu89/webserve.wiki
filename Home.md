@@ -1,10 +1,5 @@
 Welcome to the webserve memo!
-
-
-***
-[index]
-
-
+Check the pages in the right-column menu.
 
 ***
 
