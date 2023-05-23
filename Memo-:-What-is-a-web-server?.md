@@ -1,4 +1,4 @@
-# [What is a web server?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_web_server)
+## Summary
 
 The term *web server* can refer to hardware or software, or both of them working together.
 
@@ -6,6 +6,6 @@ The term *web server* can refer to hardware or software, or both of them worki
 2. On the software side, a web server includes several parts that control how web users access hosted files. At a minimum, this is an *HTTP server*. **An HTTP server is software that understands [[URLs](https://developer.mozilla.org/en-US/docs/Glossary/URL)](https://developer.mozilla.org/en-US/docs/Glossary/URL) (web addresses) and [[HTTP](https://developer.mozilla.org/en-US/docs/Glossary/HTTP)](https://developer.mozilla.org/en-US/docs/Glossary/HTTP) (the protocol your browser uses to view webpages). An HTTP server can be accessed through the domain names of the websites it stores, and it delivers the content of these hosted websites to the end user's device.**
 
 
-* [...continues](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_web_server)
+[-> What is a web server?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_web_server)
 
 ![image web server](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_web_server/web-server.svg)
