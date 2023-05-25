@@ -1,9 +1,9 @@
 ## Summary...? (it's not so clear yet)
 
 
-A normal read(2) blocks if there is no more data to read. Blocking here means sleeping and waiting. Especially in single-threaded applications, blocking I/O will bring the whole application to a halt. "If there is no data yet, the operation returns (and continues other work)" it is called non-blocking I/O. To use non-blocking I/O, pass the O_NONBLOCK flag to open(2). Non-blocking I/O sets errno to EAGAIN on return.
+A normal read(2) blocks if there is no more data to read. Blocking here means that the program sleeps or waits for data. Especially in single-threaded applications, blocking I/O will bring the whole application to a halt. "If there is no data yet, the operation returns (and continues other work)", it is called non-blocking I/O. To use non-blocking I/O, pass the O_NONBLOCK flag to open(2). Non-blocking I/O sets errno to EAGAIN on return.
 
-[... below under construction]
+[... below under construction...]
 
 The data transmission is done through a connection (we can say this connection as "Input/output(IO)", and also as "socket"). 
 If one connection is blocked and the program has to wait for it, that makes a delay.
