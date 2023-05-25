@@ -1,1 +1,3 @@
 under construction...
+
+[-> The HTTP protocol](https://www.ibm.com/docs/en/cics-ts/5.1?topic=concepts-http-protocol)
