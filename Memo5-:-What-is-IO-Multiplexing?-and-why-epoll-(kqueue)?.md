@@ -9,12 +9,11 @@ There are 3 options you can use in Linux:
 
 [-> LINUX – IO MULTIPLEXING – SELECT VS POLL VS EPOLL](https://devarea.com/linux-io-multiplexing-select-vs-poll-vs-epoll/#.ZG8U2-xBxqc)
 
+[-> select vs. poll vs. epoll](https://www.hackingnote.com/en/versus/select-vs-poll-vs-epoll/)
+
 [-> kqueue(2)](https://man.freebsd.org/cgi/man.cgi?query=kqueue&sektion=2)
 
-
-***
 
 
 Why epoll (kqueue for mac)?   -----> Because epoll (kqueue) is fast!
 
-[-> select vs. poll vs. epoll](https://www.hackingnote.com/en/versus/select-vs-poll-vs-epoll/)
