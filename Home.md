@@ -10,3 +10,6 @@ Here is another list of keywords good to know. Please add something else that yo
 * event-driven architecture
 * context switch
 * non-blocking I/O, I/O multiplexing
+
+* User Agent = web browser
+* HTTP referer
