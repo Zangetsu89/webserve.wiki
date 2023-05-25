@@ -6,6 +6,6 @@ under construction
 ***
 
 
-Why epoll (kqueue for mac)?   -----> Because Kqueue is fast!
+Why epoll (kqueue for mac)?   -----> Because epoll (kqueue) is fast!
 
 [-> select vs. poll vs. epoll](https://www.hackingnote.com/en/versus/select-vs-poll-vs-epoll/)
