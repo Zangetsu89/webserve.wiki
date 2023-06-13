@@ -12,3 +12,13 @@ It means we have to use "fcntl" before using "write", it can set the fd as non-b
   
 [-> Blocking and Non-Blocking I/0 Tutorial](https://www.linuxtoday.com/blog/blocking-and-non-blocking-i-0/)  
   
+  
+## References (thanks Colina!)
+[-> Handling TCP Connections with Kqueue Event Notification](http://eradman.com/posts/kqueue-tcp.html)
+
+[-> Kernel Queue: The Complete Guide On The Most Essential Technology For High-Performance I/O](https://habr.com/en/articles/600123/)  
+  
+[-> A TCP server with kqueue](https://dev.to/frevib/a-tcp-server-with-kqueue-527)  
+  
+[-> Scheduling Timers on OS X with Rust and Kqueue](https://nitschinger.at/Scheduling-Timers-on-OS-X-with-Rust-and-Kqueue/)
+  
