@@ -21,4 +21,17 @@ It means we have to use "fcntl" before using "write", it can set the fd as non-b
 [-> A TCP server with kqueue](https://dev.to/frevib/a-tcp-server-with-kqueue-527)  
   
 [-> Scheduling Timers on OS X with Rust and Kqueue](https://nitschinger.at/Scheduling-Timers-on-OS-X-with-Rust-and-Kqueue/)
+
+
+## struct kevent
+`
+struct kevent {
+            uintptr_t ident;        /* identifier for this event */
+            uint32_t  filter;       /* filter for event */
+            uint32_t  flags;        /* action flags for kqueue */
+            uint32_t  fflags;       /* filter flag value */
+            int64_t   data;         /* filter data value */
+            void     *udata;        /* opaque user data identifier */
+};
+`
   
